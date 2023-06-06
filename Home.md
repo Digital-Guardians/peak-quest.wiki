@@ -6,8 +6,7 @@ https://www.bigdata-forest.kr/frn/support/pr/detail/25
 
 ## UseCase
 - User
-<img src="https://github.com/Digital-Guardians/peak-quest/assets/117700630/1de25803-00f0-4138-b7ec-d29cc9ddb522" width=650/>
+<img src="https://github.com/Digital-Guardians/peak-quest/assets/117700630/d15b3ad2-cd46-48b9-a247-0c1fc2c8ee5e" width=650/>
 
 - Admin
-<img src="https://github.com/Digital-Guardians/peak-quest/assets/117700630/2662931d-3c87-4bb5-952c-aeb533100455" width=650/>
-
+<img src="https://github.com/Digital-Guardians/peak-quest/assets/117700630/21664ba3-35d3-46de-a34b-3923c6f61d5f" width=650/>
